@@ -75,8 +75,8 @@ const juanCamilo = {
 ## 📊 Estadísticas · GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=juancamiloariasrios&show_icons=true&count_private=true&locale=es&hide_border=true&bg_color=0d1117&title_color=a855f7&icon_color=22d3ee&text_color=c9d1d9&ring_color=a855f7" height="165" alt="Estadísticas de GitHub" />
-  <img src="https://streak-stats.demolab.com?user=juancamiloariasrios&locale=es&hide_border=true&background=0d1117&ring=a855f7&fire=ec4899&currStreakLabel=a855f7&sideLabels=c9d1d9&currStreakNum=f0f0f0&sideNums=f0f0f0&dates=8b949e&stroke=30363d" height="165" alt="Racha de contribuciones" />
+  <img src="https://github-readme-stats.vercel.app/api?username=juancamiloariasrios&show_icons=true&count_private=true&cache_seconds=21600&locale=es&hide_border=true&bg_color=0d1117&title_color=a855f7&icon_color=22d3ee&text_color=c9d1d9&ring_color=a855f7" height="165" alt="Estadísticas de GitHub" />
+  <img src="https://streak-stats.demolab.com?user=juancamiloariasrios&v=2&locale=es&hide_border=true&background=0d1117&ring=a855f7&fire=ec4899&currStreakLabel=a855f7&sideLabels=c9d1d9&currStreakNum=f0f0f0&sideNums=f0f0f0&dates=8b949e&stroke=30363d" height="165" alt="Racha de contribuciones" />
 </p>
 
 <div align="center">
